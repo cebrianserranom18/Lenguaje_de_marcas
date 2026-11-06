@@ -1,0 +1,155 @@
+{
+    "hotel": {
+        "Nombre": "Hotel Costa Valencia",
+        "Estrellas": 4,
+        "Activo": true,
+        "check_in": "14:00",
+        "check_out": "12:00",
+        "direcciones": [
+            {
+                "calle": "Avenidad del puerto 120",
+                "ciudad": "Valencia",
+                "codigo_postal": "46023",
+                "coordenadas": {
+                    "latitud": 39.4699,
+                    "longitud": -0.3763
+                }
+            }
+        ],
+        "contacto": {
+            "telefonos": ["961112233", "961112244"],
+            "web": null,
+            "email": "reservas@costavalencia.example"
+        },
+        "servicios": ["wifi", "desayuno", "parking", "spa"],
+        "habitaciones": [
+      {
+        "id": "H101",
+        "numero": 101,
+        "nombre": "Habitación doble",
+        "precioNoche": 89.90,
+        "capacidad": 2,
+        "disponible": true,
+        "ubicacion": {
+          "planta": 1,
+          "orientacion": "Mar"
+        },
+        "equipamiento": ["TV", "Aire acondicionado", "Minibar"],
+        "valoraciones": [4, 5, 5]
+      },
+      {
+        "id": "H205",
+        "numero": 205,
+        "nombre": "Suite \"Mar\"",
+        "precioNoche": 189.00,
+        "capacidad": 4,
+        "disponible": true,
+        "ubicacion": {
+          "planta": 2,
+          "orientacion": "Mar"
+        },
+        "equipamiento": ["TV", "Aire acondicionado", "Jacuzzi", "Terraza"],
+        "valoraciones": [5, 5]
+      },
+      {
+        "id": "H310",
+        "numero": 310,
+        "nombre": "Individual económica",
+        "precioNoche": 59.50,
+        "capacidad": 1,
+        "disponible": false,
+        "ubicacion": {
+          "planta": 3,
+          "orientacion": "Ciudad"
+        },
+        "equipamiento": null,
+        "valoraciones": null
+      }
+    ],
+    "clientes": [
+      {
+        "id": "C001",
+        "nombre": "Laura Giménez",
+        "nacimiento": "1988-04-12",
+        "documento": {
+          "tipo": "DNI",
+          "numero": "12345678Z"
+        },
+        "fidelidad": {
+          "nivel": "Oro",
+          "puntos": 1250
+        },
+        "preferencias": ["planta alta", "almohada extra"]
+      },
+      {
+        "id": "C002",
+        "nombre": "Marc Soler",
+        "nacimiento": "1995-09-30",
+        "documento": {
+          "tipo": "Pasaporte",
+          "numero": "XK918273"
+        },
+        "fidelidad": null,
+        "preferencias": null
+      },
+      {
+        "id": "C003",
+        "nombre": "Anna Petrova",
+        "nacimiento": "1979-01-22",
+        "documento": {
+          "tipo": "NIE",
+          "numero": "Y1234567X"
+        },
+        "fidelidad": {
+          "nivel": "Plata",
+          "puntos": 430
+        },
+        "preferencias": "sin gluten"
+      }
+    ],
+    "Reservas": [
+      {
+        "id": "R001",
+        "cliente": "C001",
+        "habitacion": "H101",
+        "fecha_entrada": "2026/12/10",
+        "fecha_salida": "2026/12/13",
+        "estado": "confirmada",
+        "pagado": true,
+        "metodo_pago": "tarjeta"
+      },
+      {
+        "id": "R002",
+        "cliente": "C002",
+        "habitacion": "H205",
+        "fecha_entrada": "2026/12/20",
+        "fecha_salida": "2026/12/22",
+        "estado": "pendiente",
+        "pagado": false,
+        "metodo_pago": null
+      },
+      {
+        "id": "R003",
+        "cliente": "C003",
+        "habitacion": "H101",
+        "fecha_entrada": "2027/01/05",
+        "fecha_salida": "2027/01/08",
+        "estado": "confirmada",
+        "pagado": true,
+        "metodo_pago": "transferencia"
+      },
+      {
+        "id": "R004",
+        "cliente": "C001",
+        "habitacion": "H205",
+        "fecha_entrada": "2027/02/14",
+        "fecha_salida": "2027/02/16",
+        "estado": "cancelada",
+        "pagado": false,
+        "metodo_pago": null
+      }
+    
+    ]
+    }
+}
+
