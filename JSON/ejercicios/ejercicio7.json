@@ -1,0 +1,10 @@
+{
+    "datos": [
+    {
+        "nombre": "Teclado",
+        "precio": 30,
+        "disponible": true,
+        "descuento": null
+    }
+    ]
+}
