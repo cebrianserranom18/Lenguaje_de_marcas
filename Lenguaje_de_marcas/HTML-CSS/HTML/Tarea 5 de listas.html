@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task API - Documentación</title>
+</head>
+<body>
+  <header>
+    <h1>Task API - Documentación</h1>
+    <nav aria-label="Navegación de la documentación">
+      <ul>
+        <li><a href="#introduccion">Introducción</a></li>
+        <li><a href="#endpoints">Endpoints disponibles</a></li>
+        <li><a href="#pasos">Pasos para realizar una petición</a></li>
+        <li><a href="#parametros">Parámetros</a></li>
+        <li><a href="#estructura-datos">Ejemplo de estructura de datos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="introduccion">
+      <h2>1. Introducción</h2>
+      <p>
+        <strong>Task API</strong> es una API REST ficticia que permite gestionar tareas de forma sencilla
+        (crear, consultar, actualizar y eliminar registros).
+      </p>
+    </section>
+
+    <section id="endpoints">
+      <h2>2. Endpoints disponibles</h2>
+      <ul>
+        <li><code>GET /tasks</code></li>
+        <li><code>GET /tasks/{id}</code></li>
+        <li><code>POST /tasks</code></li>
+        <li><code>PUT /tasks/{id}</code></li>
+        <li><code>DELETE /tasks/{id}</code></li>
+      </ul>
+    </section>
+
+    <section id="pasos">
+      <h2>3. Pasos para realizar una petición</h2>
+      <ol>
+        <li>Obtener el token de autenticación.</li>
+        <li>Crear la petición HTTP.</li>
+        <li>Añadir las cabeceras necesarias.</li>
+        <li>Enviar la petición.</li>
+        <li>Procesar la respuesta.</li>
+      </ol>
+    </section>
+
+    <section id="parametros">
+      <h2>4. Parámetros</h2>
+      <dl>
+        <dt><code>id</code></dt>
+        <dd>Identificador único de la tarea.</dd>
+
+        <dt><code>title</code></dt>
+        <dd>Título o resumen breve de la tarea.</dd>
+
+        <dt><code>completed</code></dt>
+        <dd>Indicador booleano que señala si la tarea está completada o pendiente.</dd>
+
+        <dt><code>createdAt</code></dt>
+        <dd>Fecha y hora de creación de la tarea (normalmente en formato ISO 8601).</dd>
+      </dl>
+    </section>
+
+    <section id="estructura-datos">
+      <h2>5. Ejemplo de estructura de datos</h2>
+      <ul>
+        <li>
+          Task
+          <ul>
+            <li>
+              Identificación
+              <ul>
+                <li><code>id</code></li>
+              </ul>
+            </li>
+            <li>
+              Información
+              <ul>
+                <li><code>title</code></li>
+                <li><code>completed</code></li>
+              </ul>
+            </li>
+            <li>
+              Fecha
+              <ul>
+                <li><code>createdAt</code></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Task API - Documentación técnica</p>
+  </footer>
+</body>
+</html>
